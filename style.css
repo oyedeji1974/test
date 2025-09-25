@@ -1,0 +1,51 @@
+*{
+    padding: 0px;
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+.first{
+    background-color: rgb(0, 0, 56);
+    color: white;
+}
+button{
+    background-color: rgb(224, 153, 0);
+    padding: 15px 30px;
+    border: 2px solid;
+    font-weight: 600;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+#nav{
+    background-color: rgb(0, 0, 56);
+}
+card{
+    background-color: white;
+}
+.card-1{
+    display: flex;
+    flex: ;
+}
+#nav{
+    display: flex;
+    color: white;
+
+}
+#nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-left: 500px;
+}
+
+.section-1{
+    padding-top: 90px;
+}
+
+header{
+    background-color: rgb(0, 0, 56);
+}
+h6{
+    color: brown;
+}
